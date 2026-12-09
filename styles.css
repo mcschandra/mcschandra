@@ -438,10 +438,6 @@ section {
     background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
 }
 
-.timeline-item:last-child::after {
-    display: none;
-}
-
 .timeline-item {
     display: flex;
     align-items: flex-start;
