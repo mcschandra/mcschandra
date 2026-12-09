@@ -434,7 +434,7 @@ section {
     left: 1.5rem;
     top: 3rem;
     width: 2px;
-    height: 3rem;
+    height: calc(100% - 3rem);
     background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
 }
 
