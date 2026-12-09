@@ -630,7 +630,7 @@ section {
     border-radius: 0.5rem;
     overflow: hidden;
     transition: all 0.3s ease;
-    group: hover;
+
 }
 
 .project-card:hover {
