@@ -460,6 +460,12 @@ section {
     color: white;
 }
 
+.timeline-logo {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
 .timeline-content {
     background: #1f2937;
     border-radius: 0.5rem;
@@ -583,6 +589,12 @@ section {
     justify-content: center;
     margin-right: 1rem;
     color: white;
+}
+
+.skill-logo {
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
 }
 
 .skill-name {
