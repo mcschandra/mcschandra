@@ -1,5 +1,16 @@
 // Smooth scrolling for navigation links
 document.addEventListener('DOMContentLoaded', function() {
+    const themeToggle = document.querySelector('.theme-toggle');
+    const themeToggleLabel = themeToggle.querySelector('.theme-toggle-label');
+
+    themeToggle.addEventListener('click', function() {
+        const isDark = document.documentElement.dataset.theme !== 'dark';
+        document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} theme`);
+        themeToggleLabel.textContent = isDark ? 'Light mode' : 'Dark mode';
+    });
+
     // Handle navigation scrolling
     const navLinks = document.querySelectorAll('.nav-link');
     const heroButtons = document.querySelectorAll('.btn[href^="#"]');
@@ -192,7 +203,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const style = document.createElement('style');
     style.textContent = `
         .nav-link.active {
-            color: #60a5fa !important;
+            color: var(--accent) !important;
         }
         .nav-link.active::after {
             width: 100% !important;
